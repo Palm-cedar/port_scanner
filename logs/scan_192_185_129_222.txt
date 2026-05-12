@@ -1,0 +1,266 @@
+
+--- Scan Report: 2026-05-07 13:21:13.560216 ---
+Target: 192.185.129.222 (Public (Internet))
+Found 8 open ports:
+  - Port 21: Error grabbing banner
+  - Port 22: SSH-2.0-OpenSSH_7.4
+  - Port 25: 421 4.7.0 Too many connections.
+  - Port 26: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 18:51:02 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 53: Error grabbing banner
+  - Port 80: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 13:21:02 GMT
+
+Server: Apache
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 110: +OK Dovecot ready.
+  - Port 143: * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.
+----------------------------------------
+
+--- Scan Report: 2026-05-07 13:36:00.697813 ---
+Target: 192.185.129.222 (Public (Internet))
+Found 13 open ports:
+  - Port 21: Error grabbing banner
+  - Port 22: SSH-2.0-OpenSSH_7.4
+  - Port 25: 421 4.7.0 Too many connections.
+  - Port 26: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:05:49 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 53: Error grabbing banner
+  - Port 80: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 13:35:49 GMT
+
+Server: Apache
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 110: +OK Dovecot ready.
+  - Port 143: * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.
+  - Port 443: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 13:35:53 GMT
+
+Server: Apache
+
+X-Robots-Tag: noindex, nofollow
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Length: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 465: Error grabbing banner
+  - Port 587: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:05:54 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 993: No banner retrieved
+  - Port 995: No banner retrieved
+----------------------------------------
+
+--- Scan Report: 2026-05-07 14:04:16.943737 ---
+Target: 192.185.129.222 (Public (Internet))
+Found 13 open ports:
+  - Port 21: Error grabbing banner
+  - Port 22: SSH-2.0-OpenSSH_7.4
+  - Port 25: 421 4.7.0 Too many connections.
+  - Port 26: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:34:05 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 53: Error grabbing banner
+  - Port 80: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 14:04:04 GMT
+
+Server: Apache
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 110: +OK Dovecot ready.
+  - Port 143: * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.
+  - Port 443: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 14:04:08 GMT
+
+Server: Apache
+
+X-Robots-Tag: noindex, nofollow
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Length: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 465: Error grabbing banner
+  - Port 587: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:34:10 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 993: No banner retrieved
+  - Port 995: No banner retrieved
+----------------------------------------
+
+--- Scan Report: 2026-05-07 14:08:16.414874 ---
+Target: 192.185.129.222 (Public (Internet))
+Found 10 open ports:
+  - Port 21: Error grabbing banner
+  - Port 22: Error grabbing banner
+  - Port 25: 421 4.7.0 Too many connections.
+  - Port 26: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:34:35 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 53: Error grabbing banner
+  - Port 80: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 14:04:46 GMT
+
+Server: Apache
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 110: +OK Dovecot ready.
+  - Port 143: * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.
+  - Port 993: No banner retrieved
+  - Port 995: No banner retrieved
+----------------------------------------
+
+--- Scan Report: 2026-05-07 14:13:14.016887 ---
+Target: 192.185.129.222 (Public (Internet))
+Found 13 open ports:
+  - Port 21: Error grabbing banner
+  - Port 22: SSH-2.0-OpenSSH_7.4
+  - Port 25: 421 4.7.0 Too many connections.
+  - Port 26: 220-bh-ht-13.webhostbox.net ESMTP Exim 4.99.2 #2 Thu, 07 May 2026 19:43:02 +0530 
+
+220-We do not authorize the use of this system to transport unsolicited, 
+
+220 and/or bulk e-mail.
+  - Port 53: Error grabbing banner
+  - Port 80: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 14:13:02 GMT
+
+Server: Apache
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 110: +OK Dovecot ready.
+  - Port 143: * OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.
+  - Port 443: HTTP/1.1 302 Found
+
+Date: Thu, 07 May 2026 14:13:06 GMT
+
+Server: Apache
+
+X-Robots-Tag: noindex, nofollow
+
+Upgrade: h2,h2c
+
+Connection: Upgrade, close
+
+Location: http://www.explorefreeresults.com/?dn=bh-ht-13.webhostbox.net&pid=5POJ5651L&spfwd=1
+
+Cache-Control: no-cache, no-store, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+Content-Length: 0
+
+Content-Type: text/html; charset=UTF-8
+  - Port 465: Error grabbing banner
+  - Port 587: Error grabbing banner
+  - Port 993: No banner retrieved
+  - Port 995: No banner retrieved
+----------------------------------------

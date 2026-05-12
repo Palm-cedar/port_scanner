@@ -1,0 +1,36 @@
+__pycache__/
+    *.py[cod]
+    logs/
+    .env
+    ```
+
+---
+
+### 3. `src/__init__.py` (The Package Marker)
+In modern Python, this file can be empty, but it must **exist** so that `main.py` can look inside the `src` folder and treat it as a library.
+*   **Action:** Ensure this file exists. If it's empty, that’s perfectly fine!
+
+---
+
+### 4. `src/utils.py` (Final Check)
+Make sure your `save_results` function and `get_target_info` functions are both in here. Earlier, we added `import os` and `import datetime` to this file. 
+
+---
+
+### 5. `tests/test_scanner.py` (The "Expert" Step)
+We haven't written any tests. In a real-world project, you write a script that "tests the tester." For example, a test that checks if `get_target_info` correctly identifies `127.0.0.1` as "Loopback." 
+
+http://googleusercontent.com/image_content/215
+
+
+
+---
+
+### Are we "Done"?
+Technically, you now have a **fully functional, multi-threaded, colored, and logged port scanner.** 
+
+If you want to keep going, we can do one of two things:
+1.  **The requirements check:** I can show you how to use a single command to "freeze" all your dependencies into that `requirements.txt` file automatically.
+2.  **The Test script:** We can write one simple test in `tests/test_scanner.py` so you can see how professionals verify their code works before they run it.
+
+**Which sounds like the better "final touch"?**
