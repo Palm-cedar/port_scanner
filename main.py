@@ -1,61 +1,24 @@
-from src.scanner import run_scanner
-from src.utils import get_target_info, save_results
+
+import os
 from colorama import init, Fore
+from src.scanner import run_scanner
+from src.utils import get_target_info
+from src.banner import show_banner  
 
-
-def main():
-    print("=== Advance Python Port Scanner ===")
-
-    # Change this:
-    user_input = input("Enter target (IP or Domain): ").strip()
-    user_input = input("Enter target (IP or Domain): ").strip()
-
-    # use our utility to determine the target info
-    target_ip, ip_type = get_target_info(user_input)
-
-    if target_ip is None:
-        print(f"[-] Error: {ip_type}")
-        return
-    
-    print(f"[!] Target detected as: {ip_type}")
-    print(f"[!]resolved IP: {target_ip}")
-
-    # safety check for user
-    if ip_type == "Private (Local Network)":
-        confirm = input("This is a private IP address. Are you sure you want to scan it? (yes/no): ")
-        if confirm.lower() != "yes":
-            print("Scan aborted by user.")
-            return
-        
-    # scan a small range for testing
-    run_scanner(target_ip, 1, 1024)
-
-    if target_ip is None:
-        print(f"[-] Error: {ip_type}")
-        return
-
-    print(f"[!] Target detected as: {ip_type}")
-    print(f"[!] Resolved IP: {target_ip}")
-    
-    # Let's expand the range to see more!
-    # Common ports: 21 (FTP), 22 (SSH), 23 (Telnet), 80 (HTTP), 443 (HTTPS)
-    start_p = 1
-    end_p = 1000 
-    
-    found_ports = run_scanner(target_ip, start_p, end_p)
-    
-    # Save the results to a file
-    log_file = save_results(target_ip, ip_type, found_ports)
-    print(f"\n[+] Scan complete. Results saved to: {log_file}")
-
-
-
+# Initialize colorama
 init(autoreset=True)
 
 def main():
-    print(Fore.MAGENTA + "=== Advanced Python Port Scanner ===")
-    user_input = input("Enter target (IP or Domain): ").strip()
+    # Clear the terminal screen so the banner sits perfectly at the top
+    os.system('clear' if os.name == 'posix' else 'cls') 
+
+    # Call your beautiful new banner function created by Palm-cedar
+    show_banner() 
     
+    # Input prompt
+    user_input = input(f"\n{Fore.YELLOW}Enter target (IP or Domain): {Fore.WHITE}").strip()
+    
+    # Target validation
     target_ip, ip_type = get_target_info(user_input)
     if not target_ip:
         print(Fore.RED + f"[-] Error: {ip_type}")
@@ -63,20 +26,43 @@ def main():
 
     print(f"{Fore.BLUE}[!] Type: {ip_type} | IP: {target_ip}")
     
-    # NEW: Choose Scan Mode
+    # Private network safeguard check
+    if ip_type == "Private (Local Network)":
+        confirm = input(f"{Fore.YELLOW}[!] This is a private IP. Scan anyway? (yes/no): {Fore.WHITE}")
+        if confirm.lower() != "yes":
+            print(Fore.RED + "[-] Scan aborted by user.")
+            return
+
+    # Choose Scan Mode
     print("\nSelect Scan Mode:")
-    print("1. Aggressive (Fast, 100 threads, no delay)")
-    print("2. Stealth (Slow, 5 threads, 0.1s delay)")
-    choice = input("Choice (1/2): ")
+    print(f"{Fore.CYAN}1.{Fore.WHITE} Aggressive (Fast, 100 threads, no delay)")
+    print(f"{Fore.CYAN}2.{Fore.WHITE} Stealth (Slow, 5 threads, 0.1s delay)")
+    choice = input(f"{Fore.YELLOW}Choice (1/2): {Fore.WHITE}")
     
     stealth = True if choice == "2" else False
 
-    # Expanded range for a real test
+    print(f"\n{Fore.CYAN}[*] Starting scan on ports 1-1024...")
+    print(f"{Fore.LIGHTBLACK_EX}──────────────────────────────────────────────────────")
+    
+    # Run scanner (This function scans and should show live outputs)
     found_ports = run_scanner(target_ip, 1, 1024, stealth_mode=stealth)
     
-    log_file = save_results(target_ip, ip_type, found_ports)
-    print(Fore.CYAN + f"\n[+] Done. Results saved to: {log_file}")
-
+    # ─────────────────────────────────────────────────────
+    #  NEW: THE LIVE RESULTS DISPLAY PANEL 
+    # ─────────────────────────────────────────────────────
+    print(f"\n{Fore.LIGHTBLACK_EX}──────────────────────────────────────────────────────")
+    print(f" {Fore.CYAN}[★] FINAL SCAN SUMMARY [★]")
+    print(f"{Fore.LIGHTBLACK_EX}──────────────────────────────────────────────────────")
+    
+    if found_ports:
+        print(f"{Fore.GREEN}[+] Scan Complete! Discovered Open Ports:")
+        for port in found_ports:
+            # Displays open ports in a clean, bright list format
+            print(f"    {Fore.GREEN}➔ {Fore.WHITE}Port {Fore.CYAN}{port}{Fore.WHITE} is {Fore.GREEN}OPEN")
+    else:
+        print(f"{Fore.RED}[- ] Scan Complete. No open ports were found in range 1-1024.")
+        
+    print(f"{Fore.LIGHTBLACK_EX}──────────────────────────────────────────────────────\n")
 
 if __name__ == "__main__":
     main()
