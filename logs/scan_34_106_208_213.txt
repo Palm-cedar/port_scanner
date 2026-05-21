@@ -1,5 +1,0 @@
-
---- Scan Report: 2026-05-07 13:14:32.468301 ---
-Target: 34.106.208.213 (Public (Internet))
-No open ports found in the scanned range.
-----------------------------------------

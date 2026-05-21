@@ -1,5 +1,0 @@
-
---- Scan Report: 2026-05-07 11:14:24.138727 ---
-Target: 192.168.1.123 (Private (Local Network))
-No open ports found in the scanned range.
-----------------------------------------

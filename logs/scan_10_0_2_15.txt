@@ -1,5 +1,0 @@
-
---- Scan Report: 2026-05-07 11:00:30.479104 ---
-Target: 10.0.2.15 (Private (Local Network))
-No open ports found in the scanned range.
-----------------------------------------
